@@ -4,7 +4,7 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
-dados = r"H:\prova_python(07)\dados_transporte_bh.csv"
+dados = r"dados_transporte_bh.csv"
 
 tabela = pd.read_csv(
     dados,
